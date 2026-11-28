@@ -6,6 +6,14 @@
   <a href="https://discord.gg/6qd3SkP6Ch" target="_blank"><img src="https://img.shields.io/discord/931137677695266856?label=Discord&logo=Discord&style=for-the-badge"></img></a>
 </div>
 <h1 align="center">Fallout 4 Terminal Theme</h1>
+
+> [!NOTE]
+> I have stopped working on this theme!
+> FDT have taken over development in my stead. If you want to continue using this theme, get it from them!
+>
+> Their github repository is over at https://github.com/fdt-themes/Fallout4TerminalTheme
+> And their discord for support is over here: https://discord.gg/nHPjQ8TTX3
+
 <img src="https://B4T3S.github.io/Fallout4TerminalTheme/img/FalloutTerminal.png">
 
 <h2>About</h2>
